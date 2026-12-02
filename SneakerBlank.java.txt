@@ -1,0 +1,44 @@
+// FILL IN THE BLANKS: replace each ______ with the missing keyword, type, or line.
+// Use your Day 1 class diagram notes to help. Rename this file to SneakerBlank.java when you are ready to compile.
+public class SneakerBlank {
+    ______ String brand;
+    ______ ______ size;
+    ______ double price;
+    ______ ______ int totalPairs;
+
+    public SneakerBlank(______ brand, double size, ______ price) {
+        ______.brand = brand;
+        ______.size = size;
+        this.price = ______;
+        ______;
+    }
+
+    // TODO: return the brand
+    public ______ getBrand() {
+        ______ null;
+    }
+
+    // TODO: return the size
+    public ______ getSize() {
+        ______ 0.0;
+    }
+
+    // TODO: return the price
+    public double getPrice() {
+        ______ 0.0;
+    }
+
+    // TODO: lower the price by the given percent
+    public ______ discount(______ percent) {
+    }
+
+    // TODO: return how many SneakerBlank objects have been created
+    public ______ ______ getTotalPairs() {
+        ______ 0;
+    }
+
+    // TODO: return a String that describes this sneaker
+    public ______ toString() {
+        return ______;
+    }
+}
