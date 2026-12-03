@@ -13,17 +13,17 @@ public class Sneaker {
 
     // TODO: return the brand
     public String getBrand() {
-        return null;
+        return brand;
     }
 
     // TODO: return the size
     public double getSize() {
-        return 0.0;
+        return size;
     }
 
     // TODO: return the price
     public double getPrice() {
-        return 0.0;
+        return price;
     }
 
     // TODO: lower the price by the given percent
@@ -32,7 +32,7 @@ public class Sneaker {
 
     // TODO: return how many Sneaker objects have been created
     public static int getTotalPairs() {
-        return 0;
+        return totalPairs;
     }
 
     // TODO: return a String that describes this sneaker
